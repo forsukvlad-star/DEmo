@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Форма</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li>Головна</li>
+        <li>Контакти</li>
+    </ul>
+
+    <!-- 🔹 Форма входу -->
+    <form action="#">
+        <input type="text" placeholder="Login" required>
+        <input type="password" placeholder="Password" required>
+        <input type="submit" value="Sign In">
+    </form>
+</nav>
+
+<!-- 🔹 Форма коментаря -->
+<form action="#" method="post" name="commentf" id="commentf">
+    <p>
+        <input type="text" name="author" id="author" size="25">
+        Ім'я
+    </p>
+
+    <p>
+        <input type="text" name="email" id="email" size="25">
+        Пошта
+    </p>
+
+    <p>
+        <textarea name="comment" id="comment" cols="48" rows="8"></textarea>
+    </p>
+
+    <p>
+        <input type="submit" value="Надіслати">
+    </p>
+</form>
+
+</body>
+</html>
